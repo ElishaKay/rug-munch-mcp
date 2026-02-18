@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "rug-munch-mcp"
-version = "1.0.0"
+version = "1.0.1"
 description = "MCP server for Rug Munch Intelligence — 19 tools for crypto token risk analysis, rug pull detection, and AI forensics"
 readme = "README.md"
 license = {text = "MIT"}

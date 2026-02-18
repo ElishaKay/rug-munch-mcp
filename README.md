@@ -1,5 +1,7 @@
 # Rug Munch Intelligence — MCP Server
 
+<!-- mcp-name: io.github.amarodeabreu/rug-munch-mcp -->
+
 [![MCP](https://img.shields.io/badge/MCP-compatible-blue)](https://modelcontextprotocol.io)
 [![Tools](https://img.shields.io/badge/tools-19-green)](https://cryptorugmunch.app/api/agent/v1/status)
 [![x402](https://img.shields.io/badge/x402-USDC-purple)](https://cryptorugmunch.app/.well-known/x402)
