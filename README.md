@@ -9,6 +9,7 @@
 [![Free Tier](https://img.shields.io/badge/free_tier-10%2Fday-brightgreen)](https://cryptorugmunch.app/api/agent/v1/check-risk)
 [![Smithery](https://img.shields.io/badge/Smithery-listed-orange)](https://smithery.ai/server/@CryptoRugMunch/rug-munch-intelligence)
 [![Glama](https://img.shields.io/badge/Glama-listed-blue)](https://glama.ai/mcp/servers/@CryptoRugMunch/rug-munch-intelligence)
+[![Coinbase x402 Ecosystem](https://img.shields.io/badge/Coinbase_x402-listed-blue?logo=coinbase)](https://github.com/coinbase/x402/blob/main/services/rug-munch-intelligence/metadata.json)
 
 > **73% of new crypto tokens are scams or honeypots.** This MCP server lets your AI agent check any token before transacting — the cheapest insurance in crypto.
 
