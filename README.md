@@ -6,7 +6,7 @@
 [![PyPI](https://img.shields.io/pypi/v/rug-munch-mcp)](https://pypi.org/project/rug-munch-mcp/)
 [![Tools](https://img.shields.io/badge/tools-19-green)](https://cryptorugmunch.app/api/agent/v1/status)
 [![x402](https://img.shields.io/badge/x402-USDC-purple)](https://cryptorugmunch.app/.well-known/x402)
-[![Free Tier](https://img.shields.io/badge/free_tier-10%2Fday-brightgreen)](https://cryptorugmunch.app/api/agent/v1/check-risk)
+[![Free Tier](https://img.shields.io/badge/free_tier-1%2Fday-brightgreen)](https://cryptorugmunch.app/api/agent/v1/check-risk)
 [![Smithery](https://img.shields.io/badge/Smithery-listed-orange)](https://smithery.ai/server/@CryptoRugMunch/rug-munch-intelligence)
 [![Glama](https://img.shields.io/badge/Glama-listed-blue)](https://glama.ai/mcp/servers/@CryptoRugMunch/rug-munch-intelligence)
 [![Coinbase x402 Ecosystem](https://img.shields.io/badge/Coinbase_x402-listed-blue?logo=coinbase)](https://github.com/coinbase/x402/blob/main/services/rug-munch-intelligence/metadata.json)
@@ -93,7 +93,7 @@ mcporter call rug-munch.check_token_risk token_address=<MINT>
 
 | Tool | What | Price |
 |------|------|-------|
-| `check_token_risk` | Quick risk score (0-100) + recommendation | **Free** (10/day) or $0.04 |
+| `check_token_risk` | Quick risk score (0-100) + recommendation | **Free** (1/day) or $0.04 |
 | `check_token_risk_premium` | Full breakdown + deployer + social OSINT | $0.10 |
 | `check_batch_risk` | Up to 20 tokens at once | $0.30 |
 | `check_deployer_history` | Deployer wallet analysis — serial rugger? | $0.06 |
@@ -193,7 +193,7 @@ Your Agent
     ├── SSE: cryptorugmunch.app/mcp/sse  (remote, no install)
     │
     └── Direct HTTP: cryptorugmunch.app/api/agent/v1/*
-        ├── Free tier (10/day, no auth)
+        ├── Free tier (1/day, no auth)
         ├── API key (1000/hr, X-API-Key header)
         └── x402 USDC (Payment-Signature header)
 ```
