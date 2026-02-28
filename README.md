@@ -17,7 +17,7 @@
 
 ## ⚡ Try It Right Now (Free)
 
-No install needed. 10 free calls/day, no auth:
+No install needed. 1 free call/day, no auth:
 
 ```bash
 curl -X POST https://cryptorugmunch.app/api/agent/v1/check-risk \
