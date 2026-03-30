@@ -213,3 +213,8 @@ MIT
 ---
 
 *Built by [CryptoRugMunch](https://cryptorugmunch.app) — the cheapest insurance in crypto.*
+
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/cryptorugmunch-rug-munch-mcp).
+
